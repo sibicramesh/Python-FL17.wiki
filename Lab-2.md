@@ -22,7 +22,7 @@ Write a program to generate a dictionary that contains (k, k*k) .Print the dicti
 
 ### Answer
 * Create a dictionary
-* print series (k,k*k)
+* Print series (k,k*k)
 
 **Screenshots**
 
