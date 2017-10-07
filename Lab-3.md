@@ -44,7 +44,7 @@ Accuracy of RBF: 88%
 
 Take Input of the project isone text file. Use the simple approach below to summarize a text file:-Read the file-Using Lemmatization, apply lemmatization on the remaining words-Using POS, remove all the verbs-Calculate the word frequency of the remaining words-Choose top five words that has been repeated most-Go through the original text that you had in the file-Find all the sentences with those most repeated words-Extract those sentences and concatenate-Enjoy the summarization
 
-Answer:
+## Answer:
 
 ![](https://github.com/sibicramesh/Python-FL17/blob/master/Lab-3/Documentation/Screen%20Shot%202017-10-07%20at%202.21.31%20AM.png)
 
