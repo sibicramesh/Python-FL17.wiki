@@ -12,6 +12,7 @@ y-axis: Availability of Hospitals per 100,000 residents
 
 ![](https://github.com/sibicramesh/Python-FL17/blob/master/Lab-3/Documentation/Screen%20Shot%202017-10-07%20at%202.20.31%20AM.png)
 
+![](https://github.com/sibicramesh/Python-FL17/blob/master/Lab-3/Documentation/Screen%20Shot%202017-10-07%20at%202.20.20%20AM.png)
 
 ## Question:
 
